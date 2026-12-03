@@ -37,7 +37,7 @@ This project addresses these challenges by analyzing flight performance data and
 
 This project aims to answer the following questions:
 
-1. Which airlines have the highest on-time performance?
+1. Which airlines have the highest and lowest on-time performance (OTP)?
 2. Which airlines have the highest rates of flight delays, cancellations, and diversions?
 3. How do average departure and arrival delays compare across different airlines?
 4. What are the main causes of flight delays and cancellations?
